@@ -1,16 +1,84 @@
-## Hi there 👋
+# Johnson M. Vincent
 
-<!--
-**johvin4014/johvin4014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 U.S. Navy Veteran | Active Secret Clearance  
+🛡 CompTIA Security+ (IAT Level II)  
+☁️ AWS Cloud & DevSecOps Student  
+🎓 BS in Information & Cybersecurity Operations (May 2026)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Cybersecurity & Cloud Skills
+
+- Network Security
+- AWS Cloud Infrastructure
+- Linux & Windows Administration
+- Vulnerability Assessment
+- Python Security Tools
+- SIEM & Security Monitoring
+
+---
+
+## Current Focus
+
+- Building cybersecurity tools with Python
+- AWS cloud security labs
+- NCL cybersecurity competitions
+- Blue Team defense strategies
+
+---
+
+## Projects
+
+- Password Strength Checker
+- File Hash Integrity Verifier
+- Python Port Scanner
+- Log Analysis Tool
+
+---
+
+## Connect With Me
+
+GitHub: https://github.com/johvin4014  
+LinkedIn: # Johnson M. Vincent
+
+🔐 U.S. Navy Veteran | Active Secret Clearance  
+🛡 CompTIA Security+ (IAT Level II)  
+☁️ AWS Cloud & DevSecOps Student  
+🎓 BS in Information & Cybersecurity Operations (May 2026)
+
+---
+
+## Cybersecurity & Cloud Skills
+
+- Network Security
+- AWS Cloud Infrastructure
+- Linux & Windows Administration
+- Vulnerability Assessment
+- Python Security Tools
+- SIEM & Security Monitoring
+
+---
+
+## Current Focus
+
+- Building cybersecurity tools with Python
+- AWS cloud security labs
+- NCL cybersecurity competitions
+- Blue Team defense strategies
+
+---
+
+## Projects
+
+- Password Strength Checker
+- File Hash Integrity Verifier
+- Python Port Scanner
+- Log Analysis Tool
+
+---
+
+## Connect With Me
+
+GitHub: https://github.com/johvin4014  
+LinkedIn: https://linkedin.com/in/johnson-vincent-cyber  
+Website: https://johnsonvincent.com  
